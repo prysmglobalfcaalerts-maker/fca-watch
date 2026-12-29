@@ -1381,5 +1381,11 @@
 "email|<010101a2a3a38df5-327b7495-eb57-4a1b-8760-6ab9da6aae16-000000@us-west-2.messagingfabric.com>": "2026-12-24T14:40:30.849975+00:00",
 "just::email|<010101a2a3a38df5-327b7495-eb57-4a1b-8760-6ab9da6aae16-000000@us-west-2.messagingfabric.com>": "2026-12-24T14:40:33.366339+00:00",
 "email|<010101a2ae26ec74-292f6fc3-cbbe-4ad8-b712-22ac128d40d9-000000@us-west-2.messagingfabric.com>": "2026-12-26T13:58:50.838282+00:00",
-"just::email|<010101a2ae26ec74-292f6fc3-cbbe-4ad8-b712-22ac128d40d9-000000@us-west-2.messagingfabric.com>": "2026-12-26T13:58:52.999045+00:00"
+"just::email|<010101a2ae26ec74-292f6fc3-cbbe-4ad8-b712-22ac128d40d9-000000@us-west-2.messagingfabric.com>": "2026-12-26T13:58:52.999045+00:00",
+"FCA news|180376": "2026-12-29T15:38:50.451004+00:00",
+"HM Treasury publications|tag:www.gov.uk,2005:/government/publications/russian-oil-services-ban": "2026-12-29T15:38:51.522929+00:00",
+"HM Treasury publications|tag:www.gov.uk,2005:/government/publications/ofsi-general-licence-int20255635700": "2026-12-29T15:38:52.456352+00:00",
+"just::FCA news|180376": "2026-12-29T15:38:54.664218+00:00",
+"just::HM Treasury publications|tag:www.gov.uk,2005:/government/publications/russian-oil-services-ban": "2026-12-29T15:38:55.520774+00:00",
+"just::HM Treasury publications|tag:www.gov.uk,2005:/government/publications/ofsi-general-licence-int20255635700": "2026-12-29T15:38:56.188267+00:00"
 }
